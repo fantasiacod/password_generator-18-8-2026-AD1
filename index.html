@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ولد كلمة مرورك في لحظة</title>
+    <link rel="stylesheet" href="style.css?v=12">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔐</text></svg>">
+    
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7665067472184122" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!-- رأس الموقع (الشعار والاسم) -->
+    <header class="site-header">
+        <div class="logo-container">
+            <i class="fas fa-user-shield"></i>
+            <h2>ولد كلمة مرورك في لحظة</h2>
+        </div>
+    </header>
+
+    <!-- مساحة إعلانية علوية -->
+    <div class="ad-space top-ad">
+        <p>مساحة إعلانية علوية (970x90)</p>
+    </div>
+
+    <div class="main-wrapper">
+        <!-- عمود إعلانات أيمن -->
+        <div class="side-column">
+            <div class="ad-space square-ad">
+                <p>مربع (250x250)</p>
+            </div>
+            <div class="ad-space side-ad">
+                <p>إعلان جانبي (160x600)</p>
+            </div>
+        </div>
+
+        <!-- العمود الأوسط -->
+        <div class="center-column">
+            <main class="container">
+                <div class="result-container">
+                    <textarea id="result" placeholder="أدخل أو ولد كلمة المرور هنا" maxlength="50" rows="2" spellcheck="false"></textarea>
+                    <div class="result-btns">
+                        <button class="btn" id="copy" title="نسخ"><i class="far fa-clipboard"></i></button>
+                        <button class="btn" id="save" title="حفظ كملف نصي"><i class="fas fa-download"></i></button>
+                    </div>
+                </div>
+
+                <div class="settings">
+                    <div class="setting">
+                        <label>طول كلمة المرور (<span id="length-val">16</span>)</label>
+                        <input type="range" id="length" min="4" max="50" value="16">
+                    </div>
+                    <div class="setting">
+                        <label>تضمين أحرف كبيرة (A-Z)</label>
+                        <input type="checkbox" id="uppercase" checked>
+                    </div>
+                    <div class="setting">
+                        <label>تضمين أحرف صغيرة (a-z)</label>
+                        <input type="checkbox" id="lowercase" checked>
+                    </div>
+                    <div class="setting">
+                        <label>تضمين أرقام (0-9)</label>
+                        <input type="checkbox" id="numbers" checked>
+                    </div>
+                    <div class="setting">
+                        <label>تضمين رموز (!@#$%)</label>
+                        <input type="checkbox" id="symbols" checked>
+                    </div>
+                </div>
+
+                <button class="btn btn-large" id="generate">توليد كلمة مرور جديدة</button>
+
+                <div class="strength-section">
+                    <p>قوة ودرجة التشفير: <span id="strength-text">ضعيفة</span></p>
+                    <div class="strength-bar-container">
+                        <div class="strength-bar" id="strength-bar"></div>
+                    </div>
+                    <p class="encryption-rate">نسبة التعقيد: <span id="complexity-percentage">0%</span></p>
+                </div>
+            </main>
+
+            <!-- إعلان أسفل الأداة مباشرة -->
+            <div class="ad-space center-ad">
+                <p>إعلان وسط (420x250)</p>
+            </div>
+            
+            <!-- قسم المحتوى النصي لتحسين محركات البحث (SEO) وقبول أدسنس -->
+            <section class="container seo-content">
+                <h2>أهمية استخدام مولد كلمات المرور</h2>
+                <p>في عصرنا الرقمي الحالي، أصبحت حماية بياناتك الشخصية والمالية ضرورة لا غنى عنها. الاعتماد على كلمات مرور ضعيفة أو مكررة يعرضك لخطر الاختراق بسهولة. لذلك، قمنا بتطوير <strong>أداة توليد كلمات المرور</strong> لتساعدك على إنشاء كلمات مرور قوية، عشوائية، وآمنة تماماً بضغطة زر واحدة، مما يجعل تخمينها مستحيلاً على برامج الاختراق.</p>
+                
+                <h3>نصائح لحماية حساباتك</h3>
+                <ul>
+                    <li>استخدم مزيجاً من الحروف الكبيرة والصغيرة والأرقام والرموز.</li>
+                    <li>لا تقلل طول كلمة المرور عن 16 حرفاً للحسابات الهامة.</li>
+                    <li>لا تستخدم نفس كلمة المرور لأكثر من حساب واحد أبداً.</li>
+                    <li>تجنب استخدام معلومات شخصية يسهل تخمينها (مثل تواريخ الميلاد).</li>
+                </ul>
+                
+                <p><strong>ملاحظة هامة:</strong> نحن نضمن خصوصيتك بنسبة 100%. تتم عملية التوليد برمجياً داخل متصفحك فقط، ولا يتم إرسال أو تخزين أي كلمات مرور على خوادمنا نهائياً.</p>
+            </section>
+        </div>
+
+        <!-- العمود الأيسر (مخفي في الجوال) -->
+        <div class="side-column">
+            <div class="ad-space square-ad">
+                <p>مساحة إعلانية (250x250)</p>
+            </div>
+            <div class="ad-space side-ad">
+                <p>مساحة إعلانية (250x600)</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- مساحة إعلانية سفلية -->
+    <div class="ad-space bottom-ad">
+        <p>مساحة إعلانية سفلية (970x90)</p>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="site-footer">
+        <div class="footer-links">
+            <a href="index.html">الرئيسية</a>
+            <a href="privacy.html">سياسة الخصوصية</a>
+            <a href="terms.html">اتفاقية الاستخدام</a>
+            <a href="contact.html">اتصل بنا</a>
+        </div>
+        <p>جميع الحقوق محفوظة &copy; 2026 - ولد كلمة مرورك في لحظة</p>
+    </footer>
+
+    <script src="script.js?v=9"></script>
+</body>
+</html>
